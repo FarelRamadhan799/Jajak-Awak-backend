@@ -1,0 +1,25 @@
+# Environment variables & rahasia (WAJIB diabaikan)
+.env
+.env.*
+
+# Virtual environment Python
+venv/
+.venv/
+env/
+
+# Cache & file kompilasi Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database lokal & hasil collectstatic
+db.sqlite3
+db.sqlite3-journal
+staticfiles/
+media/
+
+# File editor & sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
