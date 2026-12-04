@@ -37,7 +37,7 @@ DEBUG = os.getenv('DEBUG', 'False').lower() == 'true'
 
 ALLOWED_HOSTS = [
     h.strip()
-    for h in os.getenv('ALLOWED_HOSTS', '127.0.0.1,localhost,.onrender.com').split(',')
+    for h in os.getenv('ALLOWED_HOSTS', '127.0.0.1,localhost,192.168.1.158,.onrender.com').split(',')
     if h.strip()
 ]
 
@@ -149,7 +149,7 @@ CORS_ALLOWED_ORIGINS = [
     origin.strip()
     for origin in os.getenv(
         'CORS_ALLOWED_ORIGINS',
-        'http://localhost:3000,http://localhost:5173,http://192.168.1.134:3000',
+        'http://localhost:3000,http://localhost:5173,http://192.168.1.158:3000',
     ).split(',')
     if origin.strip()
 ]
